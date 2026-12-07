@@ -1,0 +1,25 @@
+{
+  "name": "privacyguard",
+  "version": "4.1.0",
+  "private": true,
+  "description": "PrivacyGuard 4.1 - self-contained DSPM and DSR prototype with Naive Bayes classification, hard erasure and PDF evidence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check database.js && node --check ml-classifier.js && node --check scanner.js && node --check risk-analyzer.js && node --check masker.js && node --check public/script.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "csv-parse": "^5.6.0",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pdfkit": "^0.16.0",
+    "dotenv": "^16.4.7"
+  }
+}
